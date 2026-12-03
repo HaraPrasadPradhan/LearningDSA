@@ -19,6 +19,7 @@ public class Stack_Operation_Using_Array {
         list.push(4);
         list.push(6);
         list.push(8);
+        list.push(14); //Check for Overflow Condition
         list.peek();
         list.pop();
         list.peek();
